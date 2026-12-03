@@ -1,7 +1,3 @@
-1- Stage 1 (screening) builds a voltage-aware oracle for each hour on the 141-bus and 533-bus feeders, using LinDistFlow corrected by one AC sweep per hour. Grover search with exclusion then finds the critical outage states, BBHT certifies safe hours, and amplitude estimation (MLAE) estimates the LOLP.
-
-2- Stage 2 (dispatch) runs a warm-start QAOA (WS-QAOA) sieve over the power-electronic devices (BESS inverter, SOP, PV-inverter Q, STATCOM). It uses n_q qubits and six transferred angles, and it sends only the B most frequent bit strings to the network model or AC power flow.
-
 
 #Setup
 
